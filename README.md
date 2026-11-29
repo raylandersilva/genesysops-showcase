@@ -33,6 +33,14 @@ Capturas da interface real em PySide6, alimentadas com agentes inventados ("Agen
 
 ![Grade de escalas: turnos, pausas e refeições por agente ao longo do dia, com a linha do horário atual](imagens/tela_grade_escalas.png)
 
+![Observador: lista de regras com modo, fase e última leitura, e os detalhes da regra selecionada](imagens/tela_observador.png)
+
+![Agendamentos: tarefas agendadas com horário, próxima execução, alvo e ações](imagens/tela_agendamentos.png)
+
+![Perdas de SLA: SLA por bloco, perdas por motivo e a tabela de cada conversa perdida](imagens/tela_perdas_sla.png)
+
+![Recuperação do dia: o que falta para voltar à meta, agentes exigidos pelo Erlang C e plano sugerido](imagens/tela_recuperacao_sla.png)
+
 ## Imagens (dados fictícios)
 
 ![Arquitetura em camadas: interface, núcleo, segundo plano, API e SQLite](imagens/arquitetura.png)
