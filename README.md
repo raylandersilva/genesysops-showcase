@@ -25,6 +25,14 @@ Aplicativo desktop para Windows que reúne, em um só lugar, as tarefas de opera
 - **Conhecimento registrado**: documentação local de 3.100 endpoints da API e um diário das descobertas práticas (limites, formatos, armadilhas).
 - **Qualidade**: mais de 2.000 testes automatizados (pytest) e testes de mutação nos módulos mais recentes.
 
+## Telas do aplicativo (dados fictícios)
+
+Capturas da interface real em PySide6, alimentadas com agentes inventados ("Agente 01", "Agente 02"…) e uma unidade de exemplo. Nada aqui vem de uma operação real.
+
+![Aderência ao vivo: indicadores no topo e a lista de agentes com status, presença e atividade](imagens/tela_aderencia.png)
+
+![Grade de escalas: turnos, pausas e refeições por agente ao longo do dia, com a linha do horário atual](imagens/tela_grade_escalas.png)
+
 ## Imagens (dados fictícios)
 
 ![Arquitetura em camadas: interface, núcleo, segundo plano, API e SQLite](imagens/arquitetura.png)
